@@ -1,0 +1,11 @@
+Order_ID,Product,Category,Region,Sales,Profit,Quantity
+1,Laptop,Electronics,North,50000,8000,5
+2,Phone,Electronics,South,30000,5000,8
+3,Table,Furniture,East,15000,2000,3
+4,Chair,Furniture,West,10000,1500,6
+5,Headphones,Electronics,North,8000,1200,10
+6,Sofa,Furniture,South,40000,7000,2
+7,Watch,Accessories,East,12000,2500,7
+8,Bag,Accessories,West,7000,1000,9
+9,Tablet,Electronics,North,20000,3000,4
+10,Desk,Furniture,South,18000,2500,3
